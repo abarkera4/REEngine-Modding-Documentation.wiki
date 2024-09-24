@@ -100,7 +100,7 @@ Now your file replacement mod is ready to be installed through Fluffy Mod Manage
 
 You can include a thumbnail with your mod so that it appears in Fluffy Mod Manager, making it easier for users to visually identify your mod. Here’s how to add one:
 
-1. Create a **256x256 pixel** image in PNG format. This image will represent your mod in the mod manager.
+1. Create an image in PNG format. This image will represent your mod in the mod manager.
 2. Name the file `thumbnail.png`.
 3. Place the `thumbnail.png` file in the root of your mod folder, alongside the `modinfo.ini` file.
 
