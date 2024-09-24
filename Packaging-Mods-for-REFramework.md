@@ -22,7 +22,7 @@ MyModName/
 
 1. **MyModName**: This is the root folder, and it should be named after your mod. It will be the folder you zip for installation with Fluffy Mod Manager.
 2. **modinfo.ini**: This file contains metadata about your mod, including the mod name, version, and description.
-3. **thumbnail.png**: A 256x256 pixel image representing your mod. This is optional but recommended to make your mod visually identifiable in Fluffy Mod Manager.
+3. **thumbnail.png**: This is optional but recommended to make your mod visually identifiable in Fluffy Mod Manager.
 4. **reframework/autorun**: Inside this folder, place your Lua script(s). The script will be automatically run by REFramework when the game launches.
 
 ### modinfo.ini Example
@@ -69,7 +69,7 @@ MyModName/
 
 1. **MyModName**: The root folder for your mod.
 2. **modinfo.ini**: Contains the metadata for your mod.
-3. **thumbnail.png**: A 256x256 pixel image representing your mod.
+3. **thumbnail.png**: An image representing your mod.
 4. **natives/YourGame**: This path mimics the original structure of the game's files. You need to match the exact path of the file you are replacing. For example, if you're replacing a texture file, you need to place the modified file under the same directory as the original within the `natives` folder.
 
 ### modinfo.ini Example
