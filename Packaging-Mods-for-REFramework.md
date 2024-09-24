@@ -1,6 +1,4 @@
-Here’s the updated version of your tutorial, now including a section about adding a thumbnail image for the packaged mod:
 
-```markdown
 # Packaging Mods for REFramework
 
 This guide will walk you through the process of packaging a Lua script mod or a file replacement mod for REFramework (REF) with the intent of using Fluffy Mod Manager as the install method. We will cover the structure, naming conventions, packaging details, and adding a thumbnail to ensure compatibility with the manager.
@@ -111,6 +109,3 @@ When users browse mods in Fluffy Mod Manager, this image will appear as the icon
 ---
 
 By following these steps, you can easily package both Lua script mods and file replacement mods for use with Fluffy Mod Manager. Happy modding!
-```
-
-The new section on including a thumbnail has been added. Let me know if there are any other changes you'd like!
